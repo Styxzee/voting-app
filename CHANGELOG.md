@@ -30,8 +30,7 @@
 - DEPLOYMENT.md
 - CHANGELOG.md
 - INSTRUCTIONS.md
-- Makefile
-- .env.example
+
 
 ## Architecture
 
